@@ -21,7 +21,7 @@ GPA: 2.98/4.00
 ## 💼 Experience
 
 **ESTÜ Blockchain** | Eskişehir, Türkiye
-*Head of Design & Media* | 01/09/2026 – Present
+*Head of Design & Media* | Sep 2026 – Present
 
 - Leading a 5-member design and media team responsible for the club's visual identity and content production.
 - Designed promotional materials (posters, social media posts, presentations) for 7+ events using Figma and Canva.
@@ -38,6 +38,14 @@ GPA: 2.98/4.00
 - **Tools & Platforms:** Git, GitHub
 - **Design:** Figma, Canva
 - **Professional Interests:** Backend Development, System Design, API Design, AI-powered Applications
+
+---
+
+## 🏓 Hobbies
+
+- 🥾 Hiking
+- 📚 Reading books
+- 🏓 Playing table tennis
 
 ---
 
